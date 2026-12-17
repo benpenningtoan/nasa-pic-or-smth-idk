@@ -1,0 +1,8 @@
+:root {
+  --index: 0px;
+}
+.img {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 50vw;
+}
